@@ -89,7 +89,13 @@ return (
 <BadgePercent size={18} />
 <span>Free Ongkir & Diskon</span>
 </div>
+
+{/*
 <h1>Snack crunchy untuk berbagi & quality time</h1>
+*/}
+
+<h1>Special edition to celebrate Christmas!</h1>
+
 <p>
 Kriuk nikmat disetiap gigitan!
 </p>
@@ -100,9 +106,10 @@ View menu <ArrowRight size={18} />
 </div>
 </div>
 
+{/* main profile pic */}
 <div className="hero-board" aria-label="Featured snack preview">
 <div className="hero-frame">
-<img src="/assets/products/nic.nic.special.webp" alt="Nic Nic product display" />
+<img src="assets/products/WhatsApp Image 2026-12-01 at 12.39.42.webp" alt="Nic Nic product display" />
 </div>
 </div>
 </section>
