@@ -17,7 +17,7 @@ const products = [
 name: "Kerupuk Babi 4 Liter",
 /* note: "Dummy product detail", */
 /* price: "$4.50", */
-image: "assets/products/nic-nic-4l.png",
+image: "assets/products/nic.nic.special.webp",
 },
 {
 name: "Lapchiong Madu 500 Gram",
