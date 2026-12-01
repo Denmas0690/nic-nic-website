@@ -17,7 +17,7 @@ const products = [
 name: "Kerupuk Babi 4 Liter",
 /* note: "Dummy product detail", */
 /* price: "$4.50", */
-image: "assets/products/nic.nic.special.webp",
+image: "assets/products/nic-nic-4l.png",
 },
 {
 name: "Lapchiong Madu 500 Gram",
@@ -102,7 +102,7 @@ View menu <ArrowRight size={18} />
 
 <div className="hero-board" aria-label="Featured snack preview">
 <div className="hero-frame">
-<img src="assets/products/nic-nic-4l.png" alt="Nic Nic product display" />
+<img src="/assets/products/nic.nic.special.webp" alt="Nic Nic product display" />
 </div>
 </div>
 </section>
