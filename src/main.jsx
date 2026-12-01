@@ -41,7 +41,7 @@ image: "assets/products/nic-nic-samcan-premium.png",
 name: "Kerupuk Babi 2 Liter",
 /* note: "Dummy product detail", */
 /* price: "$4.90", */
-image: "assets/products/nicnic-2l.png",
+image: "assets/products/nic.nic-2l.png",
 },
 {
 name: "Kerupuk Babi 250 Gram",
